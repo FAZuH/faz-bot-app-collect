@@ -1,9 +1,17 @@
+## [0.1.8](https://github.com/FAZuH/faz-bot-app-collect/compare/v0.1.7...v0.1.8) (2026-12-19)
+
+
+### Miscellaneous Chores
+
+* **ci:** remove main->release autopromote (releases are manual) ([b450b43](https://github.com/FAZuH/faz-bot-app-collect/commit/b450b438cc859385e3d9ff52b3b8e50a4bcdc300))
+
 ## [0.1.7](https://github.com/FAZuH/faz-bot-app-collect/compare/v0.1.6...v0.1.7) (2024-12-27)
 
 
 ### Miscellaneous Chores
 
 * Bump dependencies ([#1](https://github.com/FAZuH/faz-bot-app-collect/issues/1)) ([85f1caa](https://github.com/FAZuH/faz-bot-app-collect/commit/85f1caaabf8d2d6f638eda03358d9cac3ed9ad77))
+* **release:** v0.1.7 [skip ci] ([90d0a96](https://github.com/FAZuH/faz-bot-app-collect/commit/90d0a9656dbd16d1d9cead183ad5f0d6ec25a9f5))
 * Update README.md [skip ci] ([972826a](https://github.com/FAZuH/faz-bot-app-collect/commit/972826a02269ca8858fff3f8cc6f47f65f321fb1))
 * Update README.md [skip ci] ([7f7c288](https://github.com/FAZuH/faz-bot-app-collect/commit/7f7c288fa90dfa964237029fee1eafd33f37444d))
 * Update README.md [skip ci] ([35ce9a3](https://github.com/FAZuH/faz-bot-app-collect/commit/35ce9a3eae2a8e73b1896a7f2de1ae401f343827))
@@ -44,16 +52,4 @@
 * Move logs directory to logs [skip ci] ([18dc0dd](https://github.com/FAZuH/faz-bot-app-collect/commit/18dc0dd3a2f82926e199c8abac4b4ffc7b6bd883))
 * **release:** v0.1.4 [skip ci] ([2eac0bf](https://github.com/FAZuH/faz-bot-app-collect/commit/2eac0bf0e6f9fabe32bc9cfe6f42af46531e2647))
 * update README.md ([fe48ac7](https://github.com/FAZuH/faz-bot-app-collect/commit/fe48ac746f0990468a137ec9b5c4c46cb55ec042))
-
-## [0.1.3](https://github.com/FAZuH/faz-bot-app-collect/compare/v0.1.2...v0.1.3) (2024-11-26)
-
-
-### Bug Fixes
-
-* Fix unable to start app ([e3f9f1f](https://github.com/FAZuH/faz-bot-app-collect/commit/e3f9f1fd9ab1b6c168cd6bda5c6e4886a1e41137))
-
-
-### Miscellaneous Chores
-
-* **release:** v0.1.3 [skip ci] ([1cc618e](https://github.com/FAZuH/faz-bot-app-collect/commit/1cc618e1027173f81e1b50869072e0538986667a))
 
